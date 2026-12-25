@@ -1,0 +1,27 @@
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and caches
+*.log
+.cache/
+
+# Generated folders
+node_modules/
+dist/
+build/
