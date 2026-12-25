@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Python",
+    "icon": "https://img.icons8.com/color/48/python--v1.png"
+  },
+  {
+    "name": "Pandas",
+    "icon": "https://img.icons8.com/color/48/pandas.png"
+  },
+  {
+    "name": "NumPy",
+    "icon": "https://img.icons8.com/color/48/numpy.png"
+  },
+  {
+    "name": "Matplotlib",
+    "icon": "https://img.icons8.com/color/48/graph.png"
+  },
+  {
+    "name": "Seaborn",
+    "icon": "https://img.icons8.com/color/48/area-chart.png"
+  },
+  {
+    "name": "SQL",
+    "icon": "https://img.icons8.com/color/48/sql.png"
+  },
+  {
+    "name": "MySQL",
+    "icon": "https://img.icons8.com/color/48/mysql-logo.png"
+  },
+  {
+    "name": "Power BI",
+    "icon": "https://img.icons8.com/color/48/power-bi.png"
+  },
+  {
+    "name": "Tableau",
+    "icon": "https://img.icons8.com/color/48/tableau-software.png"
+  },
+  {
+    "name": "MS Excel",
+    "icon": "https://img.icons8.com/color/48/microsoft-excel-2019--v1.png"
+  },
+  {
+    "name": "Machine Learning",
+    "icon": "https://img.icons8.com/color/48/artificial-intelligence.png"
+  },
+  {
+    "name": "Generative AI",
+    "icon": "https://img.icons8.com/color/48/artificial-intelligence.png"
+  },
+  {
+    "name": "Git",
+    "icon": "https://img.icons8.com/color/48/git.png"
+  },
+  {
+    "name": "GitHub",
+    "icon": "https://img.icons8.com/glyph-neue/48/ffffff/github.png"
+  }
+]
