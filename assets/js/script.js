@@ -37,22 +37,30 @@ $(document).ready(function () {
         }, 500, 'linear')
     });
 
-    // <!-- emailjs to mail contact form data -->
-    $("#contact-form").submit(function (event) {
-        emailjs.init("user_TTDmetQLYgWCLzHTDgqxm");
-
-        emailjs.sendForm('contact_service', 'template_contact', '#contact-form')
-            .then(function (response) {
-                console.log('SUCCESS!', response.status, response.text);
-                document.getElementById("contact-form").reset();
-                alert("Form Submitted Successfully");
-            }, function (error) {
-                console.log('FAILED...', error);
-                alert("Form Submission Failed! Try Again");
-            });
+    // Contact form: open Gmail Compose with the entered details.
+    $("#contact-form").on("submit", function (event) {
         event.preventDefault();
+
+        const form = event.currentTarget;
+        const name = form.elements.name.value.trim();
+        const email = form.elements.email.value.trim();
+        const phone = form.elements.phone.value.trim();
+        const message = form.elements.message.value.trim();
+
+        if (!name || !email || !message) {
+            alert("Please enter your name, email, and message.");
+            return;
+        }
+
+        const subject = encodeURIComponent(`Portfolio enquiry from ${name}`);
+        const body = encodeURIComponent(
+            `Name: ${name}\nEmail: ${email}\nPhone: ${phone || "Not provided"}\n\nMessage:\n${message}`
+        );
+
+        const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=anpatil2665@gmail.com&su=${subject}&body=${body}`;
+        window.open(gmailUrl, "_blank", "noopener");
+        form.reset();
     });
-    // <!-- emailjs to mail contact form data -->
 
 });
 
